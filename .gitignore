@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files — too large for GitHub
+# Download link provided in README
+models/best.pt
+
+
+# Runtime generated folders
+data/stream/
+data/archived/
+data/processed_archive/
+outputs/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
